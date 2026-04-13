@@ -1,0 +1,5 @@
+Hallo heute ist Montag
+Wir arbeiten mit Git
+Das mache ich zum ersten Mal
+Das macht Spaß
+Aber wir arbeiten erst später mit diesem Text
